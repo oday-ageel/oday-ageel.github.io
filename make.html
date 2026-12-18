@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>اعمل باكدج رمضان لمحلك | موسم</title><meta name="description" content="ارفع لوجو محلك وشوف إمساكية رمضان ٢٠٢٧ و١٦ تصميم جاهزين في دقيقة. المعاينة مجاناً."><link rel="canonical" href="https://oday-ageel.github.io/make.html">
+<meta property="og:title" content="اعمل باكدج رمضان لمحلك | موسم"><meta property="og:description" content="ارفع لوجو محلك وشوف إمساكية رمضان ٢٠٢٧ و١٦ تصميم جاهزين في دقيقة. المعاينة مجاناً."><meta property="og:image" content="https://oday-ageel.github.io/img/og.jpg"><meta property="og:locale" content="ar_EG">
+<link rel="icon" href="/img/icon.png"><link rel="preload" href="/fonts/cairo-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="/style.css"></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="/">موسم</a><nav><a href="/make.html">اعمل باكدجك</a><a href="/#prices">الأسعار</a><a href="/imsakiya/">إمساكيات المحافظات</a></nav></div></header>
+<section><div class="wrap"><h2>اعمل باكدج رمضان لمحلك</h2><p class="muted">املأ البيانات وشوف التصميمات فوراً. المعاينة مجانية وعليها علامة "معاينة".</p>
+<form class="f">
+<label class="l">اسم المحل *<input id="name" type="text" required maxlength="40" placeholder="مثلاً: صيدلية الشفاء"></label>
+<label class="l">نوع النشاط<select id="kind"></select></label>
+<label class="l">المحافظة (للمواعيد)<select id="gov"></select></label>
+<label class="l">رقم التليفون أو الواتساب<input id="phone" type="tel" maxlength="20" placeholder="01xxxxxxxxx"></label>
+<label class="l full">العنوان باختصار<input id="address" type="text" maxlength="60" placeholder="مثلاً: ١٢ شارع التحرير، الدقي"></label>
+<label class="l">اللوجو<input id="logo" type="file" accept="image/*"><img id="logoPrev" alt="" hidden></label>
+<label class="l">لون المحل (بيتاخد من اللوجو)<input id="accent" type="color" value="#128c60"></label>
+<div class="l full">ألوان التصميم<div id="themes"></div></div>
+<label class="l">مواعيد العمل في رمضان<textarea id="hours" rows="3">من ١٠ الصبح لـ ٤ العصر
+ومن ٨ بالليل لـ ٢ بعد نص الليل</textarea></label>
+<label class="l">عرض رمضان<textarea id="offer" rows="3"></textarea></label>
+<label class="l">إجازة العيد<textarea id="eidNote" rows="3">إجازة أول وتاني يوم العيد
+ونرجع نستقبلكم تالت يوم إن شاء الله</textarea></label>
+<label class="l">الإمساك قبل الفجر بـ<select id="imsakMin"><option value="20">٢٠ دقيقة (المعتاد)</option><option value="15">١٥ دقيقة</option><option value="10">١٠ دقايق</option></select></label>
+<div class="full"><button id="go" class="btn" type="button">اعرض التصميمات</button><button id="forgetMe" class="btn ghost" type="button">امسح بياناتي من الجهاز ده</button></div>
+</form></div></section>
+<section id="preview" hidden><div class="wrap"><h2>المعاينة</h2><p class="muted">دوس على أي تصميم عشان تكبره. عايز تغيّر حاجة؟ عدّل فوق ودوس "اعرض التصميمات" تاني.</p><div id="grid"></div></div></section>
+<section id="buy" hidden><div class="wrap card"><h2>عجبتك؟ خد الباكدج كامل</h2>
+<div class="price"><span id="price"></span> <small>جنيه</small><span id="oldPrice" class="strike"></span></div>
+<p>كل التصميمات بجودة عالية ومن غير علامة المعاينة + ملف كابشنز جاهز + تعديل وتحميل تاني مجاناً طول الموسم.</p>
+<p class="muted">السعر نهائي ومفيش أي مصاريف تانية. وليك حق ترجع في الشراء وتسترد فلوسك خلال ١٤ يوم (<a href="/terms.html">الشروط</a>).</p>
+<label class="chk"><input id="remind" type="checkbox"> ابعتولي تذكير على واتساب قبل المناسبات الجاية (اختياري، وتقدر توقفه في أي وقت)</label>
+<button id="orderBtn" class="btn" type="button">اطلب الباكدج</button><div id="payBox" hidden></div></div></section>
+<section id="unlock"><div class="wrap card"><h3>عندك لينك أو كود الفتح؟</h3>
+<input id="code" type="text" placeholder="الصق اللينك أو الكود هنا" dir="ltr"><button id="unlockBtn" class="btn" type="button">افتح</button>
+<p id="unlockMsg"></p>
+<div id="batchBox" hidden><p><b>وضع المطابع:</b> اكتب بيانات العميل ولوجو بتاعه فوق ودوس "أضف العميل"، وكرر لكل عميل، وبعدين حمّل الكل مرة واحدة (فولدر لكل عميل).</p><button id="addClient" class="btn ghost" type="button">أضف العميل للقائمة</button><ul id="batchList"></ul></div>
+<div id="dl" hidden><button id="dlBtn" class="btn" type="button">حمّل الملفات (ZIP)</button><p id="prog" class="muted"></p></div></div></section>
+<div id="zoom" hidden></div>
+<footer><div class="wrap"><p>موسم – تصميمات المواسم لمحلك بلوجو محلك وفي دقيقة.</p>
+<p><a href="/terms.html">شروط البيع والاسترجاع</a> • <a href="/privacy.html">الخصوصية</a> • <a href="/licenses.txt">تراخيص البرمجيات والخطوط</a> • <a href="/imsakiya/">إمساكية رمضان ٢٠٢٧ لكل المحافظات</a> • <a href="https://wa.me/201094454869?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D9%85%D9%88%D8%B3%D9%85">كلمنا على واتساب</a></p>
+<p class="fine">مواقيت الصلاة محسوبة فلكياً بطريقة الهيئة المصرية العامة للمساحة؛ المرجع الرسمي هو إمساكية الهيئة.</p></div></footer>
+<script src="/app.js"></script></body></html>
